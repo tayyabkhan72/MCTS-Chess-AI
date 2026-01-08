@@ -1,0 +1,8 @@
+# Currently no external dependencies required
+# All code is implemented in pure Python using standard library only
+
+# Optional: for testing
+# pytest>=7.0.0
+
+# Optional: for type checking
+# mypy>=1.0.0
